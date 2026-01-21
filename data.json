@@ -1,0 +1,546 @@
+[
+  {
+    "category": "food",
+    "hanzi": "\u5403",
+    "pinyin": "ch\u012b",
+    "partOfSpeech": "verb",
+    "frenchMeaning": "manger",
+    "example": "\u8bf7\u5403\u70b9\u513f\u7c73\u996d\u3002"
+  },
+  {
+    "category": "food",
+    "hanzi": "\u597d\u5403",
+    "pinyin": "h\u01ceo ch\u012b",
+    "partOfSpeech": "adj",
+    "frenchMeaning": "bon; d\u00e9licieux",
+    "example": "\u60a8\u505a\u7684\u7c73\u996d\u771f\u597d\u5403\u3002"
+  },
+  {
+    "category": "food",
+    "hanzi": "\u83dc",
+    "pinyin": "c\u00e0i",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "l\u00e9gume; plat",
+    "example": "\u6211\u53bb\u8d85\u5e02\u4e70\u70b9\u513f\u83dc\u3002"
+  },
+  {
+    "category": "food",
+    "hanzi": "\u7c73\u996d",
+    "pinyin": "m\u01d0 f\u00e0n",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "riz",
+    "example": "\u6211\u7231\u5403\u7c73\u996d\u3002"
+  },
+  {
+    "category": "food",
+    "hanzi": "\u6c34\u679c",
+    "pinyin": "shu\u01d0 gu\u01d2",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "fruit",
+    "example": "\u6211\u60f3\u53bb\u5546\u5e97\u4e70\u6c34\u679c\u3002"
+  },
+  {
+    "category": "food",
+    "hanzi": "\u82f9\u679c",
+    "pinyin": "p\u00edng gu\u01d2",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "pomme",
+    "example": "\u4f60\u60f3\u4e0d\u60f3\u5403\u4e2a\u82f9\u679c\uff1f"
+  },
+  {
+    "category": "food",
+    "hanzi": "\u897f\u74dc",
+    "pinyin": "x\u012b gu\u0101",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "past\u00e8que",
+    "example": "\u8bf7\u5403\u5757\u513f\u897f\u74dc\u3002"
+  },
+  {
+    "category": "food",
+    "hanzi": "\u9e21\u86cb",
+    "pinyin": "j\u012b d\u00e0n",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "\u0153uf",
+    "example": "\u6211\u6bcf\u5929\u65e9\u4e0a\u90fd\u8981\u5403\u4e2a\u9e21\u86cb\u3002"
+  },
+  {
+    "category": "food",
+    "hanzi": "\u7f8a\u8089",
+    "pinyin": "y\u00e1ng r\u00f2u",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "viande de mouton",
+    "example": "\u6709\u4e9b\u4eba\u4e0d\u7231\u5403\u7f8a\u8089\u3002"
+  },
+  {
+    "category": "food",
+    "hanzi": "\u9c7c",
+    "pinyin": "y\u00fa",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "poisson",
+    "example": "\u6c34\u91cc\u6709\u5f88\u591a\u9c7c\u3002"
+  },
+  {
+    "category": "food",
+    "hanzi": "\u836f",
+    "pinyin": "y\u00e0o",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "m\u00e9dicament",
+    "example": "\u8fd9\u4e2a\u836f\u4e00\u5929\u5403\u4e24\u6b21\u3002"
+  },
+  {
+    "category": "drink",
+    "hanzi": "\u559d",
+    "pinyin": "h\u0113",
+    "partOfSpeech": "verb",
+    "frenchMeaning": "boire",
+    "example": "\u6211\u60f3\u559d\u6c34\u3002"
+  },
+  {
+    "category": "drink",
+    "hanzi": "\u6c34",
+    "pinyin": "shu\u01d0",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "eau",
+    "example": "\u676f\u5b50\u91cc\u8fd8\u6709\u6c34\u5417\uff1f"
+  },
+  {
+    "category": "drink",
+    "hanzi": "\u5496\u5561",
+    "pinyin": "k\u0101 f\u0113i",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "caf\u00e9",
+    "example": "\u60a8\u60f3\u559d\u5496\u5561\u8fd8\u662f\u8336\uff1f"
+  },
+  {
+    "category": "drink",
+    "hanzi": "\u725b\u5976",
+    "pinyin": "ni\u00fa n\u01cei",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "lait",
+    "example": "\u7761\u89c9\u524d\u559d\u676f\u725b\u5976\u5427\u3002"
+  },
+  {
+    "category": "drink",
+    "hanzi": "\u8336",
+    "pinyin": "ch\u00e1",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "th\u00e9",
+    "example": "\u8bf7\u559d\u676f\u8336\u5427\u3002"
+  },
+  {
+    "category": "number",
+    "hanzi": "\u96f6",
+    "pinyin": "l\u00edng",
+    "partOfSpeech": "num",
+    "frenchMeaning": "z\u00e9ro",
+    "example": "\u4eca\u5e74\u662f\u4e8c\u96f6\u4e8c\u4e09\u5e74\u3002"
+  },
+  {
+    "category": "number",
+    "hanzi": "\u4e00",
+    "pinyin": "y\u012b",
+    "partOfSpeech": "num",
+    "frenchMeaning": "un",
+    "example": "\u8fd9\u513f\u4e00\u4e2a\u4eba\u90fd\u6ca1\u6709\u3002"
+  },
+  {
+    "category": "number",
+    "hanzi": "\u4e8c",
+    "pinyin": "\u00e8r",
+    "partOfSpeech": "num",
+    "frenchMeaning": "deux",
+    "example": "\u73b0\u5728\u5341\u4e8c\u70b9\u4e86\u3002"
+  },
+  {
+    "category": "number",
+    "hanzi": "\u4e24",
+    "pinyin": "li\u01ceng",
+    "partOfSpeech": "num",
+    "frenchMeaning": "deux",
+    "example": "\u82f9\u679c\u4e24\u5757\u94b1\u4e00\u65a4\u3002"
+  },
+  {
+    "category": "number",
+    "hanzi": "\u4e09",
+    "pinyin": "s\u0101n",
+    "partOfSpeech": "num",
+    "frenchMeaning": "trois",
+    "example": "\u6211\u6709\u4e09\u672c\u4e66\u3002"
+  },
+  {
+    "category": "number",
+    "hanzi": "\u56db",
+    "pinyin": "s\u00ec",
+    "partOfSpeech": "num",
+    "frenchMeaning": "quatre",
+    "example": "\u6211\u4eec\u56db\u4e2a\u4eba\u53bb\u770b\u7535\u5f71\u3002"
+  },
+  {
+    "category": "number",
+    "hanzi": "\u4e94",
+    "pinyin": "w\u01d4",
+    "partOfSpeech": "num",
+    "frenchMeaning": "cinq",
+    "example": "\u4eca\u5929\u661f\u671f\u4e94\u3002"
+  },
+  {
+    "category": "number",
+    "hanzi": "\u516d",
+    "pinyin": "li\u00f9",
+    "partOfSpeech": "num",
+    "frenchMeaning": "six",
+    "example": "\u684c\u5b50\u4e0a\u6709\u516d\u4e2a\u676f\u5b50\u3002"
+  },
+  {
+    "category": "number",
+    "hanzi": "\u4e03",
+    "pinyin": "q\u012b",
+    "partOfSpeech": "num",
+    "frenchMeaning": "sept",
+    "example": "\u4e00\u4e2a\u661f\u671f\u6709\u4e03\u5929\u3002"
+  },
+  {
+    "category": "number",
+    "hanzi": "\u516b",
+    "pinyin": "b\u0101",
+    "partOfSpeech": "num",
+    "frenchMeaning": "huit",
+    "example": "\u4ed6\u513f\u5b50\u4eca\u5e74\u516b\u5c81\u3002"
+  },
+  {
+    "category": "number",
+    "hanzi": "\u4e5d",
+    "pinyin": "ji\u01d4",
+    "partOfSpeech": "num",
+    "frenchMeaning": "neuf",
+    "example": "\u4eca\u5929\u662f\u516b\u6708\u4e5d\u65e5\u3002"
+  },
+  {
+    "category": "number",
+    "hanzi": "\u5341",
+    "pinyin": "sh\u00ed",
+    "partOfSpeech": "num",
+    "frenchMeaning": "dix",
+    "example": "\u73b0\u5728\u662f\u5341\u6708\u3002"
+  },
+  {
+    "category": "family",
+    "hanzi": "\u5bb6",
+    "pinyin": "ji\u0101",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "famille",
+    "example": "\u6211\u5bb6\u5728\u5317\u4eac\u3002"
+  },
+  {
+    "category": "family",
+    "hanzi": "\u5988\u5988",
+    "pinyin": "m\u0101 ma",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "maman",
+    "example": "\u6211\u5988\u5988\u4e0d\u5728\u5bb6\u3002"
+  },
+  {
+    "category": "family",
+    "hanzi": "\u7238\u7238",
+    "pinyin": "b\u00e0 ba",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "p\u00e8re",
+    "example": "\u6211\u7238\u7238\u662f\u533b\u751f\u3002"
+  },
+  {
+    "category": "family",
+    "hanzi": "\u59bb\u5b50",
+    "pinyin": "q\u012b zi",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "femme",
+    "example": "\u6211\u59bb\u5b50\u4e0a\u73ed\u53bb\u4e86\u3002"
+  },
+  {
+    "category": "family",
+    "hanzi": "\u4e08\u592b",
+    "pinyin": "zh\u00e0ng f\u016b",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "mari",
+    "example": "\u6211\u4e08\u592b\u5728\u533b\u9662\u5de5\u4f5c\u3002"
+  },
+  {
+    "category": "family",
+    "hanzi": "\u5b69\u5b50",
+    "pinyin": "h\u00e1i zi",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "enfant",
+    "example": "\u6211\u6709\u4e09\u4e2a\u5b69\u5b50\u3002"
+  },
+  {
+    "category": "family",
+    "hanzi": "\u513f\u5b50",
+    "pinyin": "\u00e9r zi",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "fils",
+    "example": "\u6211\u513f\u5b50\u4e09\u5c81\u4e86\u3002"
+  },
+  {
+    "category": "family",
+    "hanzi": "\u5973\u513f",
+    "pinyin": "n\u01da \u00e9r",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "fille",
+    "example": "\u6211\u6709\u4e24\u4e2a\u5973\u513f\u3002"
+  },
+  {
+    "category": "school",
+    "hanzi": "\u5b66\u6821",
+    "pinyin": "xu\u00e9 xi\u00e0o",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "\u00e9cole",
+    "example": "\u6211\u4eec\u5b66\u6821\u5f88\u5927\u3002"
+  },
+  {
+    "category": "school",
+    "hanzi": "\u5b66\u751f",
+    "pinyin": "xu\u00e9 sh\u0113ng",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "\u00e9l\u00e8ve",
+    "example": "\u6211\u4eec\u5b66\u6821\u7684\u5b66\u751f\u5f88\u591a\u3002"
+  },
+  {
+    "category": "school",
+    "hanzi": "\u8001\u5e08",
+    "pinyin": "l\u01ceo sh\u012b",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "professeur",
+    "example": "\u4ed6\u662f\u6211\u4eec\u7684\u6c49\u8bed\u8001\u5e08\u3002"
+  },
+  {
+    "category": "school",
+    "hanzi": "\u5b66\u4e60",
+    "pinyin": "xu\u00e9 x\u00ed",
+    "partOfSpeech": "verb",
+    "frenchMeaning": "apprendre",
+    "example": "\u4f60\u559c\u6b22\u5b66\u4e60\u6c49\u8bed\u5417\uff1f"
+  },
+  {
+    "category": "school",
+    "hanzi": "\u8003\u8bd5",
+    "pinyin": "k\u01ceo sh\u00ec",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "examen",
+    "example": "\u4ed6\u5728\u51c6\u5907\u8003\u8bd5\u3002"
+  },
+  {
+    "category": "school",
+    "hanzi": "\u4e66",
+    "pinyin": "sh\u016b",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "livre",
+    "example": "\u6211\u559c\u6b22\u8bfb\u4e66\u3002"
+  },
+  {
+    "category": "time",
+    "hanzi": "\u4eca\u5929",
+    "pinyin": "j\u012bn ti\u0101n",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "aujourd'hui",
+    "example": "\u6211\u4eca\u5929\u53bb\u5317\u4eac\u3002"
+  },
+  {
+    "category": "time",
+    "hanzi": "\u660e\u5929",
+    "pinyin": "m\u00edng ti\u0101n",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "demain",
+    "example": "\u660e\u5929\u662f\u661f\u671f\u4e00\u3002"
+  },
+  {
+    "category": "time",
+    "hanzi": "\u6628\u5929",
+    "pinyin": "zu\u00f3 ti\u0101n",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "hier",
+    "example": "\u4ed6\u6628\u5929\u6ca1\u6765\u3002"
+  },
+  {
+    "category": "time",
+    "hanzi": "\u73b0\u5728",
+    "pinyin": "xi\u00e0n z\u00e0i",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "maintenant",
+    "example": "\u73b0\u5728\u662f\u5341\u4e8c\u70b9\u3002"
+  },
+  {
+    "category": "time",
+    "hanzi": "\u5c0f\u65f6",
+    "pinyin": "xi\u01ceo sh\u00ed",
+    "partOfSpeech": "noun",
+    "frenchMeaning": "heure",
+    "example": "\u6211\u770b\u4e86\u4e00\u5c0f\u65f6\u4e66\u3002"
+  },
+  {
+    "category": "verb",
+    "hanzi": "\u662f",
+    "pinyin": "sh\u00ec",
+    "partOfSpeech": "verb",
+    "frenchMeaning": "\u00eatre",
+    "example": "\u4ed6\u662f\u5b66\u751f\u3002"
+  },
+  {
+    "category": "verb",
+    "hanzi": "\u6709",
+    "pinyin": "y\u01d2u",
+    "partOfSpeech": "verb",
+    "frenchMeaning": "avoir; il y a",
+    "example": "\u684c\u5b50\u4e0a\u6709\u4e00\u672c\u4e66\u3002"
+  },
+  {
+    "category": "verb",
+    "hanzi": "\u53bb",
+    "pinyin": "q\u00f9",
+    "partOfSpeech": "verb",
+    "frenchMeaning": "aller",
+    "example": "\u6211\u53bb\u4e2d\u56fd\u3002"
+  },
+  {
+    "category": "verb",
+    "hanzi": "\u6765",
+    "pinyin": "l\u00e1i",
+    "partOfSpeech": "verb",
+    "frenchMeaning": "venir",
+    "example": "\u4ed6\u6628\u5929\u6765\u4e86\u3002"
+  },
+  {
+    "category": "verb",
+    "hanzi": "\u770b",
+    "pinyin": "k\u00e0n",
+    "partOfSpeech": "verb",
+    "frenchMeaning": "regarder; lire",
+    "example": "\u6211\u5728\u770b\u4e66\u3002"
+  },
+  {
+    "category": "verb",
+    "hanzi": "\u542c",
+    "pinyin": "t\u012bng",
+    "partOfSpeech": "verb",
+    "frenchMeaning": "\u00e9couter",
+    "example": "\u4f60\u542c\u6211\u8bf4\u3002"
+  },
+  {
+    "category": "verb",
+    "hanzi": "\u8bf4",
+    "pinyin": "shu\u014d",
+    "partOfSpeech": "verb",
+    "frenchMeaning": "parler",
+    "example": "\u4ed6\u8bf4\u6c49\u8bed\u3002"
+  },
+  {
+    "category": "verb",
+    "hanzi": "\u60f3",
+    "pinyin": "xi\u01ceng",
+    "partOfSpeech": "verb",
+    "frenchMeaning": "penser; vouloir",
+    "example": "\u6211\u60f3\u53bb\u5317\u4eac\u3002"
+  },
+  {
+    "category": "verb",
+    "hanzi": "\u4f1a",
+    "pinyin": "hu\u00ec",
+    "partOfSpeech": "verb",
+    "frenchMeaning": "pouvoir; savoir",
+    "example": "\u6211\u4f1a\u5f00\u8f66\u3002"
+  },
+  {
+    "category": "verb",
+    "hanzi": "\u505a",
+    "pinyin": "zu\u00f2",
+    "partOfSpeech": "verb",
+    "frenchMeaning": "faire",
+    "example": "\u6211\u505a\u4f5c\u4e1a\u3002"
+  },
+  {
+    "category": "adjective",
+    "hanzi": "\u597d",
+    "pinyin": "h\u01ceo",
+    "partOfSpeech": "adj",
+    "frenchMeaning": "bon",
+    "example": "\u4eca\u5929\u5929\u6c14\u5f88\u597d\u3002"
+  },
+  {
+    "category": "adjective",
+    "hanzi": "\u5927",
+    "pinyin": "d\u00e0",
+    "partOfSpeech": "adj",
+    "frenchMeaning": "grand",
+    "example": "\u8fd9\u4e2a\u5b66\u6821\u5f88\u5927\u3002"
+  },
+  {
+    "category": "adjective",
+    "hanzi": "\u5c0f",
+    "pinyin": "xi\u01ceo",
+    "partOfSpeech": "adj",
+    "frenchMeaning": "petit",
+    "example": "\u8fd9\u4e2a\u82f9\u679c\u5f88\u5c0f\u3002"
+  },
+  {
+    "category": "adjective",
+    "hanzi": "\u591a",
+    "pinyin": "du\u014d",
+    "partOfSpeech": "adj",
+    "frenchMeaning": "beaucoup",
+    "example": "\u8fd9\u91cc\u4eba\u5f88\u591a\u3002"
+  },
+  {
+    "category": "adjective",
+    "hanzi": "\u5c11",
+    "pinyin": "sh\u01ceo",
+    "partOfSpeech": "adj",
+    "frenchMeaning": "peu",
+    "example": "\u6c34\u5f88\u5c11\u3002"
+  },
+  {
+    "category": "adjective",
+    "hanzi": "\u6f02\u4eae",
+    "pinyin": "pi\u00e0o liang",
+    "partOfSpeech": "adj",
+    "frenchMeaning": "joli",
+    "example": "\u5979\u5f88\u6f02\u4eae\u3002"
+  },
+  {
+    "category": "particle",
+    "hanzi": "\u5417",
+    "pinyin": "ma",
+    "partOfSpeech": "particle",
+    "frenchMeaning": "question",
+    "example": "\u4f60\u597d\u5417\uff1f"
+  },
+  {
+    "category": "particle",
+    "hanzi": "\u4e0d",
+    "pinyin": "b\u00f9",
+    "partOfSpeech": "adv",
+    "frenchMeaning": "n\u00e9gation",
+    "example": "\u6211\u4e0d\u662f\u5b66\u751f\u3002"
+  },
+  {
+    "category": "particle",
+    "hanzi": "\u5f88",
+    "pinyin": "h\u011bn",
+    "partOfSpeech": "adv",
+    "frenchMeaning": "tr\u00e8s",
+    "example": "\u4ed6\u5f88\u9ad8\u3002"
+  },
+  {
+    "category": "particle",
+    "hanzi": "\u4e5f",
+    "pinyin": "y\u011b",
+    "partOfSpeech": "adv",
+    "frenchMeaning": "aussi",
+    "example": "\u6211\u4e5f\u53bb\u3002"
+  },
+  {
+    "category": "particle",
+    "hanzi": "\u90fd",
+    "pinyin": "d\u014du",
+    "partOfSpeech": "adv",
+    "frenchMeaning": "tous",
+    "example": "\u6211\u4eec\u90fd\u6765\u4e86\u3002"
+  }
+]

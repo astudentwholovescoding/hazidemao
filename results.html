@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>汉字的猫</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <img id="profilePicture">
+        <h2 id="username"></h2>
+        <i class="fa-solid fa-gears" onclick="document.location.href = 'settings.html'"></i>
+        <script src="header.js"></script>
+    </header>
+
+    <div class="content">
+        <div style="height: 177px;"></div>
+        <h3>Bravo, tu as répondu correctement à</h3>
+        <h1 id="score">0</h1>
+        <h3>questions sur 10</h3>
+
+        <button onclick="document.location.href = 'index.html'" id="backButton">Continuer</button>
+
+        <script>
+            const params = new URLSearchParams(window.location.search);
+            document.getElementById('score').innerHTML = Number(params.get('score'))
+        </script>
+    </div>
+</body>
+</html>

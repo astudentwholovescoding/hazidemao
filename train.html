@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>汉字的猫</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <img id="profilePicture">
+        <h2 id="username"></h2>
+        <i class="fa-solid fa-gears" onclick="document.location.href = 'settings.html'"></i>
+        <script src="header.js"></script>
+    </header>
+
+    <div id="progressBar"></div>
+
+    <div class="content">
+        <div style="height: 177px;"></div>
+
+        <h1 id="question">[question]</h1>
+
+        <div id="answerDiv" style="display: none;">
+            <h2 id="answer">[answer]</h2>
+            <div class="validButtons">
+                <div id="okButtonDiv"><button id="okButton"><h3>J'avais juste</h3></button></div>
+                <div id="notOkButtonDiv"><button id="notOkButton"><h5>Je me suis trompé</h5></button></div>
+            </div>
+        </div>
+
+        <div>
+            <button onclick="document.getElementById('answerDiv').style.display = 'block'; this.style.display = 'none'"><h4>Afficher la réponse</h4></button>
+        </div>
+    </div>
+
+    <script src="train.js"></script>
+</body>
+</html>

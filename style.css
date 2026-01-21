@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-family: "Sour Gummy", sans-serif;
+    background: #fefae0;
+    color: #d4a373;
+    text-align: center;
+}
+
+header {
+    display: flex;
+    justify-content: space-around;
+    background: #faedcd;
+    align-items: center;
+    height: 75px;
+}
+
+header img {
+    width: 55px;
+    height: 5cap;
+    border-radius: 15px;
+}
+
+header i {
+    font-size: 35px;
+}
+
+.kitten {
+    display: flex;
+    justify-content: center;
+}
+
+.kitten img {
+    max-width: 100%;
+    max-height: 650px;
+}
+
+.bottom-div {
+    position: absolute;
+    bottom: 0;
+    height: 100px;
+    width: 100%;
+}
+
+.bottom-div button {
+    font-family: "Sour Gummy", sans-serif;
+    padding: 10px;
+    border-radius: 15px;
+    border: none;
+    background: #d4a373;
+    color: #fefae0;
+}
+
+#progressBar {
+    background-color: #d4a373;
+    width: 10%;
+    height: 5px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+}
+
+.content h1 {
+    margin: 15px;
+}
+
+.content button {
+    margin: 15px;
+    font-family: "Sour Gummy", sans-serif;
+    padding: 10px;
+    border-radius: 15px;
+    border: 3px solid #d4a373;
+    background: #d4a373;
+    color: #fefae0;
+    width: 150px;
+}
+
+.validButtons {
+    margin: 15px;
+}
+
+#okButton {
+    margin: 15px;
+    font-family: "Sour Gummy", sans-serif;
+    padding: 10px;
+    border-radius: 15px;
+    border: 3px solid #d4a373;
+    background: #d4a373;
+    color: #fefae0;
+}
+
+#notOkButton {
+    margin: 10px;
+    font-family: "Sour Gummy", sans-serif;
+    padding: 10px;
+    border-radius: 15px;
+    border: 3px solid #d4a373;
+    background: #fefae0;
+    color: #d4a373;
+}
+
+#backButton {
+    position: absolute;
+    bottom: 150px;
+    align-self: center;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form h2 {
+    margin: 15px;
+}
+
+.form button, input {
+    align-self: center;
+}

@@ -1,0 +1,2 @@
+document.getElementById('profilePicture').src = localStorage.getItem('profilePicture') || "assets/images/icon.png";
+document.getElementById('username').innerHTML = localStorage.getItem('username') || "客人"
